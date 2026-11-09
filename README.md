@@ -11,10 +11,10 @@
 ## 📰 Publications
 - **TopBrain segmentation challenge for whole brain vessel anatomy**, [Under Review](https://www.medrxiv.org/content/10.64898/2026.05.28.26354312v1) 
 - **Adapting Vision Foundation Model via Sparsely-Gated Mixture-of-Experts for Brain Disease Diagnosis**, Under Review 
-- **DReAM-SAM: Dynamic Region-Adaptive Modulated Segment Anything Model with Self-Prompting for Medical Image Segmentation**, Under Review
 - **Integrating Multimodal Large Language Models with Adaptive Context-Aware Decoding for Robust Medical Report Generation**, Under Review
 - **MEASURE: Multi-scale Minimal Sufficient Representation Learning for Domain Generalization in Sleep Staging**, [Under Review](https://openreview.net/pdf?id=Ww599CnVnU)
 ---
+- **[2026] DReAM-SAM: Dynamic Region-Adaptive Modulated Segment Anything Model for Fully Automatic Medical Image Segmentation**, [IEEE TMI](https://ieeetmi.org/authors-instructions/), JCR-IF: 12.4, Radiology, Nuclear Medicine \& Medical Imaging: 6/218, Computer Science, Interdisciplinary Applications 6/185
 - **[2026] Cortically-Resolved Recurrent Architecture for fMRI**, [NeurIPS'26](https://neurips.cc/Downloads/2026), Main Track
 - **[2026] DyMix: Dynamic Frequency Mixup Scheduler- based Unsupervised Domain Adaptation for Enhancing Alzheimer’s Disease Identification**, [Pattern Recognition](https://doi.org/10.1016/j.patcog.2026.114719), JCR-IF: 9.1, Engineering, Electrical & Electronic: 25/369
 - **[2026] The TopCoW Challenge—Topology-Aware Circle of Willis Segmentation for CT and MR Angiography**, [NEJM AI](https://ai.nejm.org/)

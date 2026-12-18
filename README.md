@@ -9,6 +9,7 @@
 - Deep Learning Framework: TensorFlow/Keras, PyTorch
 
 ## 📰 Publications
+- **The Brain as Its Own Reference: Steering Vision Foundation Models with Hemispheric Deviations**, Under Review 
 - **TopBrain segmentation challenge for whole brain vessel anatomy**, [Under Review](https://www.medrxiv.org/content/10.64898/2026.05.28.26354312v1) 
 - **Adapting Vision Foundation Model via Sparsely-Gated Mixture-of-Experts for Brain Disease Diagnosis**, Under Review 
 - **Integrating Multimodal Large Language Models with Adaptive Context-Aware Decoding for Robust Medical Report Generation**, Under Review
